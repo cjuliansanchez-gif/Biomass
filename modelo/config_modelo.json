@@ -1,0 +1,50 @@
+{
+  "backbone": "facebook/dinov2-base",
+  "tile_w": 448,
+  "tile_h": 224,
+  "grid_x": 1,
+  "grid_y": 1,
+  "crop_pct": 0.0,
+  "mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "std": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+  ],
+  "embedding": "concat(CLS, mean(patch tokens)); promedio entre tiles",
+  "embedding_file": "X_emb_dinov2-base_g1x1_t448x224_crop0.0_n357.npy",
+  "embedding_dim": 1536,
+  "n_images": 357,
+  "base_targets": [
+    "Dry_Green_g",
+    "Dry_Dead_g",
+    "Dry_Clover_g"
+  ],
+  "all_targets": [
+    "Dry_Green_g",
+    "Dry_Dead_g",
+    "Dry_Clover_g",
+    "GDM_g",
+    "Dry_Total_g"
+  ],
+  "target_log1p": false,
+  "n_folds": 5,
+  "group_column": "Sampling_Date",
+  "excluded_images": [],
+  "color_features": [
+    "exg",
+    "green_frac",
+    "brown_frac",
+    "saturation",
+    "value",
+    "brightness",
+    "contrast",
+    "edge_density"
+  ],
+  "model": "Ridge",
+  "model_file": "modelo_final_Ridge.joblib"
+}
