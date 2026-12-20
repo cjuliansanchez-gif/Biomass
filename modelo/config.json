@@ -1,7 +1,9 @@
 {
   "backbone": "facebook/dinov2-base",
-  "tile_w": 448,
-  "tile_h": 224,
+  "img_width":448,
+  #"tile_w": 448,
+  "img_height":224,
+  #"tile_h": 224,
   "grid_x": 1,
   "grid_y": 1,
   "crop_pct": 0.0,
