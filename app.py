@@ -74,7 +74,8 @@ def complete_targets(pred3: np.ndarray) -> pd.DataFrame:
 
 
 # ----------------------------- Interfaz -----------------------------
-st.title("🌿 Competencia Kaggle: Estimación de biomasa de pasturas")
+st.title("🌿 Competencia Kaggle: ")
+st.subtitle("Estimación de biomasa de pasturas")
 st.caption("Sube una o varias fotos cenitales (vista desde arriba) de pastura y el modelo "
            "estima la biomasa seca en gramos.")
 
