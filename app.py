@@ -17,6 +17,16 @@ import torch
 from PIL import Image, ImageOps
 from transformers import AutoModel
 
+from pathlib import Path
+
+
+st.set_page_config(page_title="Biomass", layout="wide")
+
+css_path = Path(__file__).parent / "assets" / "style.css"
+if css_path.exists():
+    css = css_path.read_text(encoding="utf-8")
+    st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+    
 MODEL_DIR = Path(__file__).parent / "modelo"
 MODEL_FILE = MODEL_DIR / "modelo_final.joblib"
 BACKBONE_DIR = MODEL_DIR / "dinov2_base"
