@@ -8,4 +8,4 @@ pillow
 joblib
 # IMPORTANTE: fija aquí la MISMA versión de scikit-learn que usaste en Colab
 # (en Colab ejecuta: import sklearn; print(sklearn.__version__)). Ejemplo:
-scikit-learn
+scikit-learn==1.6.1
