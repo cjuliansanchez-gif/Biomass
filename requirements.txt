@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.36
+torch
+transformers
+numpy
+pandas
+pillow
+joblib
+# IMPORTANTE: fija aquí la MISMA versión de scikit-learn que usaste en Colab
+# (en Colab ejecuta: import sklearn; print(sklearn.__version__)). Ejemplo:
+scikit-learn
