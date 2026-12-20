@@ -13,14 +13,9 @@ import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
-
-from utils.style import load_css
-
 import torch
 from PIL import Image, ImageOps
 from transformers import AutoModel
-
-load_css()
 
 MODEL_DIR = Path(__file__).parent / "modelo"
 MODEL_FILE = MODEL_DIR / "modelo_final.joblib"
