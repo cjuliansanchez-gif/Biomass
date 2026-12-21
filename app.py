@@ -78,8 +78,14 @@ st.caption("Competencia Kaggle: CSIRO - Image2Biomass Prediction")
 st.caption("Sube una o varias fotos cenitales (vista desde arriba) de pastura y el modelo "
            "estima la biomasa seca en gramos.")
 
+#with st.sidebar:
+ #   with st.container(border=True):
+  #      st.subheader("Título del marco")
+   #     st.write("Este texto está encerrado dentro de un marco en la barra lateral.")
+
 with st.sidebar:
     st.header("Acerca del modelo")
+    with st.container(border=True):
     st.markdown(
         "- **Extractor:** DINOv2 (congelado)\n"
         "- **Regresor:** Ridge sobre los embeddings\n"
