@@ -1,5 +1,5 @@
 [theme]
-primaryColor = "#2E7D32"           # Color principal (ej. verde pastura)
+primaryColor = "#020014"           # Color principal (ej. verde pastura)
 backgroundColor = "#011236"        # Color de fondo
 secondaryBackgroundColor = "#3D0606" # Fondo de la barra lateral y widgets
 textColor = "#E4E7ED"              # <--- AQUÍ defines el color del texto (en Hex)
